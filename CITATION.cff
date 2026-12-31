@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Complete Ethereum Development"
+abstract: "Complete Ethereum Development by Dea Saka Kurnia Putra."
+type: software
+authors:
+  - family-names: "Putra"
+    given-names: "Dea Saka Kurnia"
+    alias: "DSKPutra"
+repository-code: "https://github.com/DSKPutra/Complete-Ethereum-Development"
+url: "https://github.com/DSKPutra/Complete-Ethereum-Development"
